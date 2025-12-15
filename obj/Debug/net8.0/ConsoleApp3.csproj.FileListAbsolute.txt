@@ -1,0 +1,15 @@
+/Users/darronmanning/repos/ConsoleApp3/bin/Debug/net8.0/ConsoleApp3
+/Users/darronmanning/repos/ConsoleApp3/bin/Debug/net8.0/ConsoleApp3.deps.json
+/Users/darronmanning/repos/ConsoleApp3/bin/Debug/net8.0/ConsoleApp3.runtimeconfig.json
+/Users/darronmanning/repos/ConsoleApp3/bin/Debug/net8.0/ConsoleApp3.dll
+/Users/darronmanning/repos/ConsoleApp3/bin/Debug/net8.0/ConsoleApp3.pdb
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.AssemblyInfoInputs.cache
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.AssemblyInfo.cs
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.csproj.CoreCompileInputs.cache
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.dll
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/refint/ConsoleApp3.dll
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.pdb
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.genruntimeconfig.cache
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ref/ConsoleApp3.dll
+/Users/darronmanning/repos/ConsoleApp3/obj/Debug/net8.0/ConsoleApp3.sourcelink.json
