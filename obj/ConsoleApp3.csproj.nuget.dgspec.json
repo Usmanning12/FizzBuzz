@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/darronmanning/repos/ConsoleApp3/ConsoleApp3.csproj": {}
+    "/Users/darronmanning/repos/FizzBuzz-old/ConsoleApp3.csproj": {}
   },
   "projects": {
-    "/Users/darronmanning/repos/ConsoleApp3/ConsoleApp3.csproj": {
+    "/Users/darronmanning/repos/FizzBuzz-old/ConsoleApp3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/darronmanning/repos/ConsoleApp3/ConsoleApp3.csproj",
+        "projectUniqueName": "/Users/darronmanning/repos/FizzBuzz-old/ConsoleApp3.csproj",
         "projectName": "ConsoleApp3",
-        "projectPath": "/Users/darronmanning/repos/ConsoleApp3/ConsoleApp3.csproj",
+        "projectPath": "/Users/darronmanning/repos/FizzBuzz-old/ConsoleApp3.csproj",
         "packagesPath": "/Users/darronmanning/.nuget/packages/",
-        "outputPath": "/Users/darronmanning/repos/ConsoleApp3/obj/",
+        "outputPath": "/Users/darronmanning/repos/FizzBuzz-old/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/darronmanning/.nuget/NuGet/NuGet.Config"
